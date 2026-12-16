@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T03:14:03.883735+00:00",
+  "updatedAt": "2026-12-16T18:24:46.711929+00:00",
   "ok": true,
   "custeelOk": true,
   "imeOk": false,
   "cnyUsd": 0.14923511,
-  "usdIrr": 2855000.0,
+  "usdIrr": 2875000.0,
   "steel": [
     {
       "id": "seaborne62",
@@ -130,15 +130,15 @@
       "id": "tangshan_billet",
       "name": "Tangshan Billet 150×150",
       "nameFa": "بیلت تانگشان",
-      "value": 416.37,
+      "value": 417.86,
       "unit": "دلار/تن",
       "change": 0.0,
       "changePct": 0.0,
       "region": "china",
       "basis": "market",
-      "nativeValue": 2790.0,
+      "nativeValue": 2800.0,
       "nativeUnit": "یوان/تن",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "source": "custeel-steel-market",
       "note": "Common Carbon Square Billet(150*150)"
     },
@@ -2867,6 +2867,10 @@
       {
         "date": "2026-12-15",
         "value": 416.366
+      },
+      {
+        "date": "2026-12-16",
+        "value": 417.858
       }
     ],
     "hr_shanghai": [
@@ -2975,8 +2979,8 @@
   "indicators": [
     {
       "label": "CUSPI",
-      "latest": "3408.93",
-      "change": "-9.04"
+      "latest": "3408.96",
+      "change": "0.03"
     },
     {
       "label": "CSPI",

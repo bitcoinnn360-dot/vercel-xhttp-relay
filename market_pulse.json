@@ -34,6 +34,23 @@
       "flowGoldFunds": 0.0,
       "perCapitaBuy": 104.34,
       "perCapitaSell": 136.81
+    },
+    {
+      "time": "09:10",
+      "positive": 787,
+      "negative": 96,
+      "flat": 254,
+      "orderBuy": 24024.9,
+      "orderSell": 2201.3,
+      "retailFlow": -1772.9,
+      "flowStocks": -466.8,
+      "flowEquityFunds": -145.9,
+      "flowFixedIncome": -1160.3,
+      "flowBasicMetals": 0.0,
+      "flowMetalOres": 0.0,
+      "flowGoldFunds": 0.0,
+      "perCapitaBuy": 102.05,
+      "perCapitaSell": 112.76
     }
   ],
   "days": {
@@ -9111,33 +9128,50 @@
         "flowGoldFunds": 0.0,
         "perCapitaBuy": 104.34,
         "perCapitaSell": 136.81
+      },
+      {
+        "time": "09:10",
+        "positive": 787,
+        "negative": 96,
+        "flat": 254,
+        "orderBuy": 24024.9,
+        "orderSell": 2201.3,
+        "retailFlow": -1772.9,
+        "flowStocks": -466.8,
+        "flowEquityFunds": -145.9,
+        "flowFixedIncome": -1160.3,
+        "flowBasicMetals": 0.0,
+        "flowMetalOres": 0.0,
+        "flowGoldFunds": 0.0,
+        "perCapitaBuy": 102.05,
+        "perCapitaSell": 112.76
       }
     ]
   },
   "current": {
-    "asOf": "2026-12-16T05:35:02.078244+00:00",
-    "time": "09:05",
+    "asOf": "2026-12-16T05:40:02.568179+00:00",
+    "time": "09:10",
     "dateJalali": "1405/09/25",
     "source": "tradersarena",
     "breadth": {
-      "positive": 739,
-      "negative": 110,
-      "flat": 348,
-      "total": 1197
+      "positive": 787,
+      "negative": 96,
+      "flat": 254,
+      "total": 1137
     },
-    "orderBuyBillionToman": 23982.8,
-    "orderSellBillionToman": 2366.9,
-    "retailMoneyFlowBillionToman": -1607.8,
-    "equityRetailMoneyFlowBillionToman": -561.9,
-    "flowStocksBillionToman": -554.4,
-    "flowEquityFundsBillionToman": -7.5,
-    "flowFixedIncomeBillionToman": -1045.9,
+    "orderBuyBillionToman": 24024.9,
+    "orderSellBillionToman": 2201.3,
+    "retailMoneyFlowBillionToman": -1772.9,
+    "equityRetailMoneyFlowBillionToman": -612.7,
+    "flowStocksBillionToman": -466.8,
+    "flowEquityFundsBillionToman": -145.9,
+    "flowFixedIncomeBillionToman": -1160.3,
     "flowBasicMetalsBillionToman": 0.0,
     "flowMetalOresBillionToman": 0.0,
     "flowGoldFundsBillionToman": 0.0,
-    "perCapitaBuyMillionToman": 104.34,
-    "perCapitaSellMillionToman": 136.81,
+    "perCapitaBuyMillionToman": 102.05,
+    "perCapitaSellMillionToman": 112.76,
     "note": "داده زنده TradersArena · ورود پول بازار + صنایع"
   },
-  "updatedAt": "2026-12-16T05:35:02.080941+00:00"
+  "updatedAt": "2026-12-16T05:40:02.570803+00:00"
 }

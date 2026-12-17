@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-16T18:24:46.711929+00:00",
+  "updatedAt": "2026-12-17T14:39:35.691649+00:00",
   "ok": true,
   "custeelOk": true,
   "imeOk": false,
-  "cnyUsd": 0.14923511,
-  "usdIrr": 2875000.0,
+  "cnyUsd": 0.1488953,
+  "usdIrr": 2865000.0,
   "steel": [
     {
       "id": "seaborne62",
       "name": "CSI Seaborne Index Fe62%",
       "nameFa": "شاخص سنگ‌آهن دریایی ۶۲٪ (CSI)",
-      "value": 88.8,
+      "value": 88.5,
       "unit": "دلار/تن",
-      "change": 0.4,
-      "changePct": 0.45,
+      "change": -0.3,
+      "changePct": -0.34,
       "region": "global",
       "basis": "index",
       "source": "custeel-indicator"
@@ -22,10 +22,10 @@
       "id": "portside62",
       "name": "CSI Portside Index Fe62%",
       "nameFa": "شاخص سنگ‌آهن بندری ۶۲٪",
-      "value": 85.58,
+      "value": 85.44,
       "unit": "دلار/تن",
-      "change": 0.62,
-      "changePct": 0.73,
+      "change": -0.14,
+      "changePct": -0.16,
       "region": "china",
       "basis": "portside",
       "source": "custeel-indicator"
@@ -34,15 +34,15 @@
       "id": "pb61",
       "name": "Australian PB fines 61.5% FOB",
       "nameFa": "نرمه استرالیا PB ۶۱.۵٪ FOB",
-      "value": 74.9,
+      "value": 74.6,
       "unit": "دلار/تن FOB",
       "change": 0.0,
       "changePct": 0.0,
       "region": "global",
       "basis": "FOB",
-      "nativeValue": 74.9,
+      "nativeValue": 74.6,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-seaborne-fob",
       "note": "Australia seaborne FOB"
     },
@@ -50,15 +50,15 @@
       "id": "brbf",
       "name": "Brazilian BRBF fines 62.5% FOB",
       "nameFa": "نرمه BRBF برزیل ۶۲.۵٪ FOB",
-      "value": 58.4,
+      "value": 58.1,
       "unit": "دلار/تن FOB",
       "change": 0.0,
       "changePct": 0.0,
       "region": "global",
       "basis": "FOB",
-      "nativeValue": 58.4,
+      "nativeValue": 58.1,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-seaborne-fob",
       "note": "Brazil seaborne FOB"
     },
@@ -66,15 +66,15 @@
       "id": "br_pellet",
       "name": "Brazilian pellets 65% FOB",
       "nameFa": "گندله برزیل ۶۵٪ FOB",
-      "value": 86.6,
+      "value": 86.3,
       "unit": "دلار/تن FOB",
       "change": 0.0,
       "changePct": 0.0,
       "region": "global",
       "basis": "FOB",
-      "nativeValue": 86.6,
+      "nativeValue": 86.3,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-seaborne-fob",
       "note": "Brazil seaborne FOB"
     },
@@ -82,15 +82,15 @@
       "id": "chile_conc",
       "name": "Chilean concentrates 67% FOB",
       "nameFa": "کنسانتره شیلی ۶۷٪ FOB",
-      "value": 62.9,
+      "value": 62.8,
       "unit": "دلار/تن FOB",
       "change": 0.0,
       "changePct": 0.0,
       "region": "global",
       "basis": "FOB",
-      "nativeValue": 62.9,
+      "nativeValue": 62.8,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-seaborne-fob",
       "note": "Chile seaborne FOB"
     },
@@ -98,15 +98,15 @@
       "id": "iran_conc",
       "name": "Iranian concentrates 67% FOB",
       "nameFa": "کنسانتره ایران ۶۷٪ FOB",
-      "value": 82.9,
+      "value": 82.8,
       "unit": "دلار/تن FOB",
       "change": 0.0,
       "changePct": 0.0,
       "region": "iran",
       "basis": "FOB",
-      "nativeValue": 82.9,
+      "nativeValue": 82.8,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-seaborne-fob",
       "note": "Iran seaborne FOB"
     },
@@ -114,15 +114,15 @@
       "id": "iran_hem",
       "name": "Iranian hematite fines 62% FOB",
       "nameFa": "هماتیت ایران ۶۲٪ FOB",
-      "value": 51.8,
+      "value": 51.5,
       "unit": "دلار/تن FOB",
       "change": 0.0,
       "changePct": 0.0,
       "region": "iran",
       "basis": "FOB",
-      "nativeValue": 51.8,
+      "nativeValue": 51.5,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-seaborne-fob",
       "note": "Iran seaborne FOB"
     },
@@ -130,7 +130,7 @@
       "id": "tangshan_billet",
       "name": "Tangshan Billet 150×150",
       "nameFa": "بیلت تانگشان",
-      "value": 417.86,
+      "value": 416.91,
       "unit": "دلار/تن",
       "change": 0.0,
       "changePct": 0.0,
@@ -138,7 +138,7 @@
       "basis": "market",
       "nativeValue": 2800.0,
       "nativeUnit": "یوان/تن",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-steel-market",
       "note": "Common Carbon Square Billet(150*150)"
     },
@@ -162,7 +162,7 @@
       "id": "rebar_beijing",
       "name": "Beijing Rebar 16mm HRB400E",
       "nameFa": "میلگرد پکن ۱۶ میل",
-      "value": 450.69,
+      "value": 449.66,
       "unit": "دلار/تن",
       "change": 0.0,
       "changePct": 0.0,
@@ -170,7 +170,7 @@
       "basis": "market",
       "nativeValue": 3020.0,
       "nativeUnit": "یوان/تن",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "custeel-steel-market",
       "note": "Hebei Steel"
     }
@@ -195,8 +195,8 @@
   },
   "billetStocks": {
     "label": "موجودی بیلت تانگشان",
-    "value": 1792.0,
-    "wowChange": -15.0,
+    "value": 1724.0,
+    "wowChange": -68.0,
     "unit": "هزار تن",
     "source": "custeel-indicator"
   },
@@ -557,6 +557,10 @@
       {
         "date": "2026-12-16",
         "value": 74.9
+      },
+      {
+        "date": "2026-12-17",
+        "value": 74.6
       }
     ],
     "brbf": [
@@ -915,6 +919,10 @@
       {
         "date": "2026-12-16",
         "value": 58.4
+      },
+      {
+        "date": "2026-12-17",
+        "value": 58.1
       }
     ],
     "br_pellet": [
@@ -1273,6 +1281,10 @@
       {
         "date": "2026-12-16",
         "value": 86.6
+      },
+      {
+        "date": "2026-12-17",
+        "value": 86.3
       }
     ],
     "iran_conc": [
@@ -1639,6 +1651,10 @@
       {
         "date": "2026-12-16",
         "value": 82.9
+      },
+      {
+        "date": "2026-12-17",
+        "value": 82.8
       }
     ],
     "iran_hem": [
@@ -2005,6 +2021,10 @@
       {
         "date": "2026-12-16",
         "value": 51.8
+      },
+      {
+        "date": "2026-12-17",
+        "value": 51.5
       }
     ],
     "chile_conc": [
@@ -2363,6 +2383,10 @@
       {
         "date": "2026-12-16",
         "value": 62.9
+      },
+      {
+        "date": "2026-12-17",
+        "value": 62.8
       }
     ],
     "rebar_beijing": [
@@ -2641,6 +2665,10 @@
       {
         "date": "2026-12-16",
         "value": 450.69
+      },
+      {
+        "date": "2026-12-17",
+        "value": 449.664
       }
     ],
     "tangshan_billet": [
@@ -2871,6 +2899,10 @@
       {
         "date": "2026-12-16",
         "value": 417.858
+      },
+      {
+        "date": "2026-12-17",
+        "value": 416.907
       }
     ],
     "hr_shanghai": [
@@ -2979,8 +3011,8 @@
   "indicators": [
     {
       "label": "CUSPI",
-      "latest": "3408.96",
-      "change": "0.03"
+      "latest": "3411.50",
+      "change": "2.54"
     },
     {
       "label": "CSPI",
@@ -2989,13 +3021,13 @@
     },
     {
       "label": "CSI Seaborne Index Fe62%",
-      "latest": "88.80",
-      "change": "0.40"
+      "latest": "88.50",
+      "change": "-0.30"
     },
     {
       "label": "CSI Portside Index Fe62%",
-      "latest": "85.58",
-      "change": "0.62"
+      "latest": "85.44",
+      "change": "-0.14"
     },
     {
       "label": "China's BF Operating Rate",
@@ -3015,12 +3047,12 @@
     {
       "label": "Operating Rate of China's Coking Plants",
       "latest": "69.17%",
-      "change": "-0.56%"
+      "change": "-"
     },
     {
       "label": "Tangshan Billet Stocks (kt)",
-      "latest": "1792",
-      "change": "-15"
+      "latest": "1724",
+      "change": "-68"
     },
     {
       "label": "Iron Ore Stocks at Ports (kt)",
@@ -3029,13 +3061,13 @@
     },
     {
       "label": "Coke Stocks in Coking Plants (kt)",
-      "latest": "324",
-      "change": "-14"
+      "latest": "346",
+      "change": "22"
     },
     {
       "label": "Coke Stocks in Mills (kt)",
-      "latest": "4418",
-      "change": "12"
+      "latest": "4375",
+      "change": "-43"
     }
   ],
   "imeMeta": {},

@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T18:16:23.622486+00:00",
+  "updatedAt": "2026-12-29T16:00:28.584075+00:00",
   "ok": true,
   "custeelOk": true,
   "imeOk": false,
   "cnyUsd": 0.14959434,
-  "usdIrr": 2895000.0,
+  "usdIrr": 2913000.0,
   "steel": [
     {
       "id": "seaborne62",
@@ -42,7 +42,7 @@
       "basis": "FOB",
       "nativeValue": 72.5,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "custeel-seaborne-fob",
       "note": "Australia seaborne FOB"
     },
@@ -58,7 +58,7 @@
       "basis": "FOB",
       "nativeValue": 54.0,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "custeel-seaborne-fob",
       "note": "Brazil seaborne FOB"
     },
@@ -66,15 +66,15 @@
       "id": "br_pellet",
       "name": "Brazilian pellets 65% FOB",
       "nameFa": "گندله برزیل ۶۵٪ FOB",
-      "value": 82.1,
+      "value": 82.2,
       "unit": "دلار/تن FOB",
       "change": 0.0,
       "changePct": 0.0,
       "region": "global",
       "basis": "FOB",
-      "nativeValue": 82.1,
+      "nativeValue": 82.2,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "custeel-seaborne-fob",
       "note": "Brazil seaborne FOB"
     },
@@ -90,7 +90,7 @@
       "basis": "FOB",
       "nativeValue": 61.6,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "custeel-seaborne-fob",
       "note": "Chile seaborne FOB"
     },
@@ -106,7 +106,7 @@
       "basis": "FOB",
       "nativeValue": 81.8,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "custeel-seaborne-fob",
       "note": "Iran seaborne FOB"
     },
@@ -122,7 +122,7 @@
       "basis": "FOB",
       "nativeValue": 50.5,
       "nativeUnit": "دلار/تن FOB",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "custeel-seaborne-fob",
       "note": "Iran seaborne FOB"
     },
@@ -170,7 +170,7 @@
       "basis": "market",
       "nativeValue": 3010.0,
       "nativeUnit": "یوان/تن",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "source": "custeel-steel-market",
       "note": "Hebei Steel"
     }
@@ -585,6 +585,10 @@
       {
         "date": "2026-12-28",
         "value": 72.5
+      },
+      {
+        "date": "2026-12-29",
+        "value": 72.5
       }
     ],
     "brbf": [
@@ -970,6 +974,10 @@
       },
       {
         "date": "2026-12-28",
+        "value": 54.0
+      },
+      {
+        "date": "2026-12-29",
         "value": 54.0
       }
     ],
@@ -1357,6 +1365,10 @@
       {
         "date": "2026-12-28",
         "value": 82.1
+      },
+      {
+        "date": "2026-12-29",
+        "value": 82.2
       }
     ],
     "iran_conc": [
@@ -1746,6 +1758,10 @@
       },
       {
         "date": "2026-12-28",
+        "value": 81.8
+      },
+      {
+        "date": "2026-12-29",
         "value": 81.8
       }
     ],
@@ -2137,6 +2153,10 @@
       {
         "date": "2026-12-28",
         "value": 50.5
+      },
+      {
+        "date": "2026-12-29",
+        "value": 50.5
       }
     ],
     "chile_conc": [
@@ -2523,6 +2543,10 @@
       {
         "date": "2026-12-28",
         "value": 61.6
+      },
+      {
+        "date": "2026-12-29",
+        "value": 61.6
       }
     ],
     "rebar_beijing": [
@@ -2828,6 +2852,10 @@
       },
       {
         "date": "2026-12-28",
+        "value": 450.279
+      },
+      {
+        "date": "2026-12-29",
         "value": 450.279
       }
     ],

@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T15:47:40.503588+00:00",
+  "updatedAt": "2027-01-01T16:08:19.154862+00:00",
   "ok": true,
   "custeelOk": true,
   "imeOk": false,
-  "cnyUsd": 0.15005402,
+  "cnyUsd": 0.15005756,
   "usdIrr": 2949400.0,
   "steel": [
     {
@@ -146,7 +146,7 @@
       "id": "hr_shanghai",
       "name": "Shanghai HRC 3.0×1500 Q235B",
       "nameFa": "ورق گرم شانگهای",
-      "value": 471.17,
+      "value": 471.18,
       "unit": "دلار/تن",
       "change": 0.0,
       "changePct": 0.0,
@@ -162,7 +162,7 @@
       "id": "rebar_beijing",
       "name": "Beijing Rebar 16mm HRB400E",
       "nameFa": "میلگرد پکن ۱۶ میل",
-      "value": 450.16,
+      "value": 450.17,
       "unit": "دلار/تن",
       "change": 0.0,
       "changePct": 0.0,
@@ -2908,7 +2908,7 @@
       },
       {
         "date": "2026-12-31",
-        "value": 450.162
+        "value": 450.173
       }
     ],
     "tangshan_billet": [
@@ -3276,72 +3276,11 @@
       },
       {
         "date": "2026-12-31",
-        "value": 471.17
+        "value": 471.181
       }
     ]
   },
-  "indicators": [
-    {
-      "label": "CUSPI",
-      "latest": "3387.21",
-      "change": "-2.86"
-    },
-    {
-      "label": "CSPI",
-      "latest": "88.48",
-      "change": "-0.28"
-    },
-    {
-      "label": "CSI Seaborne Index Fe62%",
-      "latest": "86.10",
-      "change": "-1.30"
-    },
-    {
-      "label": "CSI Portside Index Fe62%",
-      "latest": "84.40",
-      "change": "-0.58"
-    },
-    {
-      "label": "China's BF Operating Rate",
-      "latest": "78.26%",
-      "change": "-0.34%"
-    },
-    {
-      "label": "China's EAF Operating Rate",
-      "latest": "54.83%",
-      "change": "-1.03%"
-    },
-    {
-      "label": "Operating Rate of China's Domestic Mines",
-      "latest": "61.38%",
-      "change": "0.29%"
-    },
-    {
-      "label": "Operating Rate of China's Coking Plants",
-      "latest": "69.20%",
-      "change": "0.03%"
-    },
-    {
-      "label": "Tangshan Billet Stocks (kt)",
-      "latest": "1786",
-      "change": "-2"
-    },
-    {
-      "label": "Iron Ore Stocks at Ports (kt)",
-      "latest": "168520",
-      "change": "1900"
-    },
-    {
-      "label": "Coke Stocks in Coking Plants (kt)",
-      "latest": "331",
-      "change": "-15"
-    },
-    {
-      "label": "Coke Stocks in Mills (kt)",
-      "latest": "4335",
-      "change": "-40"
-    }
-  ],
+  "indicators": [],
   "imeMeta": {},
   "source": "custeel"
 }
